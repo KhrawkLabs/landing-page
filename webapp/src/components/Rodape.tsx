@@ -10,8 +10,7 @@ export default function Rodape() {
         <div className="rodape-marca">
           <img src="/khrawk.svg" alt="" aria-hidden="true" />
           <p>
-            Khrawk Labs — software house. Projetamos, desenvolvemos e mantemos
-            software em produção.
+            Khrawk Labs. Desenvolvimento de software em Maringá, PR.
           </p>
         </div>
 
@@ -26,6 +25,7 @@ export default function Rodape() {
 
         <nav className="rodape-coluna" aria-label="Projetos">
           <p className="rotulo">Projetos</p>
+          <Link to="/projetos/batecerto">BateCerto</Link>
           <Link to="/projetos/velo">Velo</Link>
           <Link to="/projetos/sos-maringa">SOS Maringá</Link>
           <a href="https://bertalhajoias.pages.dev/" target="_blank" rel="noreferrer">Bertalha Semijoias</a>

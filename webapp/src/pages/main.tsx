@@ -1,3 +1,4 @@
+import BateCertoPage from "./BateCertoPage";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { Analytics } from "@vercel/analytics/react";
@@ -15,6 +16,7 @@ createRoot(document.getElementById("root")!).render(
       <Routes>
         <Route path="/" element={<App />} />
         <Route path="/khrawk" element={<KhrawkPage />} />
+        <Route path="/projetos/batecerto" element={<BateCertoPage />} />
         <Route path="/projetos/velo" element={<VeloPage />} />
         <Route path="/projetos/auduo" element={<AuDuoPage />} />
         <Route path="/projetos/sos-maringa" element={<SosMaringaPage />} />

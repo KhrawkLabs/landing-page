@@ -284,3 +284,69 @@
     padding: 18px 0 0;
   }
 }
+
+/* Tema claro restrito à vitrine e à apresentação do BateCerto. */
+.labs {
+  --preto: #fff;
+  --tinta: #fff;
+  --osso: #171714;
+  --osso-70: #454540;
+  --osso-45: #5d5d56;
+  --osso-25: #67675f;
+  --filete: #e1e1db;
+  --filete-forte: #bcbcb2;
+  --ambar: #ffda31;
+  --secao: clamp(54px, 7vw, 96px);
+  background: white;
+  color: var(--osso);
+  color-scheme: light;
+  min-height: 100vh;
+}
+body:has(.labs)::after { display: none; }
+.labs .nav-marca img, .labs .rodape-marca img { filter: brightness(0); }
+.labs .nav-marca em { color: inherit; }
+.labs .nav-cta, .labs .botao { border-radius: 8px; }
+.labs .nav-cta, .labs .botao-ambar { background: var(--ambar); color: var(--osso); border-color: var(--ambar); }
+.labs .botao:hover, .labs .nav-cta:hover { background: var(--osso); color: white; border-color: var(--osso); }
+.labs .home-hero { padding: clamp(48px,7vw,96px) 0; }
+.labs .hero-topo { padding-bottom: 24px; }
+.labs .hero-topo p:first-child::before { content:""; display:inline-block; width:10px; height:10px; margin-right:10px; background: var(--ambar); border-radius:50%; }
+.labs .home-hero-grade { grid-template-columns: 1.7fr 1fr; gap: 3vw; }
+.labs .home-titulo { font-size:clamp(40px,6.1vw,88px); letter-spacing:-.065em; line-height:1.04; }
+.labs .destaque { color:inherit; background:linear-gradient(transparent 73%,var(--ambar) 73% 93%,transparent 93%); }
+.labs .home-marca { background:var(--ambar); border-radius:50%; max-width:360px; padding:12%; filter:none; opacity:1; }
+.labs .home-sub { margin-top:24px; }
+.labs .botao, .labs .card-acao, .labs .servico-acao { text-transform:none; font:600 1rem/1.4 var(--display); letter-spacing:0; }
+.labs .servico-num, .labs .servico-acao, .labs .card-acao, .labs .piloto .rotulo { color:var(--osso); }
+.labs .servico-num { font-weight:bold; align-self:start; border-bottom:4px solid var(--ambar); }
+.labs .servico:hover, .labs .piloto { background:#fff9dc; }
+.labs .piloto { border-color:var(--filete); }
+.labs .card { border-radius:16px; }
+.labs .card-acao { margin-top:auto; align-self:flex-start; border-bottom:3px solid var(--ambar); }
+.labs .card-ponto { background:#fffbea; }
+.labs .card-ponto h3 { margin-block:14px 8px; }
+.labs .card-telas img { max-width:112px; }
+.labs .servicos { border-radius:16px; overflow:hidden; }
+.labs .secao { scroll-margin-top:65px; }
+.labs .contato-email { overflow-wrap:anywhere; }
+.ponto-detalhe { padding-block:48px; }
+.ponto-detalhe a:not(.botao) { color:inherit; }
+.ponto-intro { display:grid; grid-template-columns:1.2fr 1fr; align-items:center; gap:36px; margin-block:56px; }
+.ponto-intro .botao { justify-self:end; }
+.ponto-intro h2 { font-size:2rem; margin:0 0 12px; }
+.ponto-detalhe figure { margin:0; }
+.ponto-detalhe figure img { height:auto; border-radius:16px; }
+.ponto-detalhe figcaption { font-size:.9rem; margin-top:8px; color:var(--osso-70); }
+@media(max-width:880px){
+  .labs .home-hero-grade,.ponto-intro {grid-template-columns:1fr}
+  .labs .home-titulo { font-size:clamp(34px,10.7vw,72px); }
+  .ponto-intro .botao {justify-self:start}
+  .labs .hero-topo {gap:10px;flex-wrap:wrap}
+  .labs .hero-topo p {font-size:10px}
+  .labs .botao {padding:14px 18px;justify-content:center}
+}
+@media(max-width:540px){
+  .labs .botao {width:100%}
+  .labs .card {padding:22px}
+  .labs .contato-email {font-size:6vw}
+}
