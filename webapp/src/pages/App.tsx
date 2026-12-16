@@ -1,4 +1,5 @@
-import { Link } from "react-router-dom";
+import { useEffect } from "react";
+import { Link, useLocation } from "react-router-dom";
 import NavMenu from "../components/NavMenu";
 import Rodape from "../components/Rodape";
 import { useRevelar } from "../hooks/useRevelar";
@@ -24,9 +25,9 @@ const WHATSAPP_MANUTENCAO = wpp(
 const SERVICOS = [
   {
     num: "01",
-    titulo: "Site que traz cliente",
+    titulo: "Sites e lojas virtuais",
     texto:
-      "Página rápida, Google Meu Negócio arrumado e botão direto para o seu WhatsApp. Você vê quantos contatos chegaram por ela.",
+      "Criamos sua vitrine, organizamos seu perfil no Google e conectamos os pedidos ao WhatsApp.",
     acao: "Quero um site",
     href: WHATSAPP_SITE,
   },
@@ -42,7 +43,7 @@ const SERVICOS = [
     num: "03",
     titulo: "Integração e automação",
     texto:
-      "Seus sistemas conversando entre si: API, planilha, WhatsApp e cobrança. Menos digitação repetida, menos erro.",
+      "Conectamos planilhas, sistemas de cobrança e WhatsApp para que a equipe não precise digitar os mesmos dados duas vezes.",
     acao: "Conversar",
     href: WHATSAPP_CONTATO,
   },
@@ -50,31 +51,31 @@ const SERVICOS = [
 
 export default function App() {
   useRevelar();
+  const { hash } = useLocation();
+  useEffect(() => {
+    if (hash) document.getElementById(hash.slice(1))?.scrollIntoView();
+  }, [hash]);
 
   return (
-    <>
+    <div className="labs">
       <NavMenu />
 
       <main>
         <header className="hero home-hero">
           <div className="container">
             <div className="hero-topo">
-              <p className="rotulo">Khrawk Labs</p>
-              <p className="rotulo">Software house</p>
+
+              <p className="rotulo">Desenvolvimento de software</p>
               <p className="rotulo">Maringá · PR</p>
             </div>
 
             <div className="home-hero-grade">
               <div>
                 <h1 className="home-titulo">
-                  Software que <span className="destaque">trabalha</span>
-                  <br />
-                  pela sua empresa.
+                  Sites e sistemas<br /><span className="destaque">sob medida.</span>
                 </h1>
                 <p className="texto home-sub">
-                  Sites que trazem cliente para o WhatsApp, sistemas sob medida
-                  e produtos próprios em produção. Quem conversa com você é quem
-                  escreve o código.
+                  Criamos sites, aplicativos e sistemas para empresas. Você fala direto com quem desenvolve o projeto, da primeira conversa ao suporte.
                 </p>
                 <div className="hero-acoes">
                   <a
@@ -86,33 +87,20 @@ export default function App() {
                     <span>Conversar no WhatsApp</span>
                   </a>
                   <a href="#produtos" className="botao botao-vazado">
-                    <span>Ver o que já está no ar</span>
+                    <span>Ver projetos</span>
                   </a>
                 </div>
               </div>
 
               <img
-                src="/khrawk.svg"
+                src="/harpia.svg"
                 alt=""
                 aria-hidden="true"
                 className="home-marca"
               />
             </div>
 
-            <dl className="numeros">
-              <div>
-                <dt>2</dt>
-                <dd>projetos no ar, SOS Maringá em lançamento</dd>
-              </div>
-              <div>
-                <dt>R$ 1 mil+</dt>
-                <dd>em vendas da Bertalha Semijoias desde que o site entrou no ar</dd>
-              </div>
-              <div>
-                <dt>4 anos</dt>
-                <dd>de .NET em sistemas corporativos</dd>
-              </div>
-            </dl>
+
           </div>
         </header>
 
@@ -122,7 +110,7 @@ export default function App() {
               <div>
                 <p className="rotulo">Para a sua empresa</p>
                 <h2>
-                  O que a gente <span className="serifa">faz</span>.
+                  Nossos serviços.
                 </h2>
               </div>
               <p className="texto">
@@ -155,9 +143,9 @@ export default function App() {
           <div className="container">
             <div className="secao-topo" data-revelar>
               <div>
-                <p className="rotulo">No ar</p>
+                <p className="rotulo">Produtos e clientes</p>
                 <h2>
-                  O que já está <span className="serifa">funcionando</span>.
+                  Nossos projetos.
                 </h2>
               </div>
             </div>
@@ -165,7 +153,7 @@ export default function App() {
             <div className="vitrine">
               <Link
                 to="/projetos/velo"
-                className="card card-grande"
+                className="card"
                 data-revelar
               >
                 <div className="card-topo">
@@ -178,14 +166,7 @@ export default function App() {
                   veículo por QR Code, caixa, fiado, agendamento e cobrança
                   recorrente. Teste grátis de 15 dias.
                 </p>
-                <ul className="card-recursos">
-                  <li>Ordem de serviço e orçamento</li>
-                  <li>Histórico do carro por QR Code</li>
-                  <li>Caixa, fiado e relatórios</li>
-                  <li>Agendamento online</li>
-                  <li>Assinatura com cobrança automática</li>
-                  <li>Nota fiscal de serviço (NFS-e)</li>
-                </ul>
+
                 <ul className="card-lista">
                   <li>Multi-tenant</li>
                   <li>.NET 10</li>
@@ -193,6 +174,16 @@ export default function App() {
                   <li>React</li>
                 </ul>
                 <span className="card-acao">Conhecer o Velo →</span>
+              </Link>
+
+              <Link to="/projetos/batecerto" className="card card-ponto" data-revelar>
+                <div className="card-topo">
+                  <span className="status status-construcao">Em desenvolvimento</span>
+                  <span className="card-tag">Controle de ponto</span>
+                </div>
+                <h3><img src="/projetos/batecerto/Logo.svg" alt="BateCerto" width="215" /></h3>
+                <p>Registro de ponto pelo celular para a equipe e um painel para o gestor acompanhar jornadas, intervalos e pedidos de ajuste.</p>
+                <span className="card-acao">Conhecer o BateCerto →</span>
               </Link>
 
               <Link
@@ -245,7 +236,7 @@ export default function App() {
             <div>
               <p className="rotulo">Piloto aberto · Climatização</p>
               <h2>
-                Você faz PMOC? <span className="serifa">Vamos construir junto.</span>
+                Você faz PMOC? <span className="serifa">Participe do piloto.</span>
               </h2>
             </div>
             <div>
@@ -272,7 +263,7 @@ export default function App() {
               <div>
                 <p className="rotulo">Como funciona</p>
                 <h2>
-                  Do primeiro oi ao <span className="serifa">sistema no ar</span>.
+                  Como trabalhamos.
                 </h2>
               </div>
             </div>
@@ -310,9 +301,7 @@ export default function App() {
           <div className="container" data-revelar>
             <p className="rotulo">Contato</p>
             <h2 style={{ marginTop: 20 }}>
-              Conte o seu desafio.
-              <br />
-              Devolvemos <span className="serifa">a solução</span>.
+              Vamos falar do seu projeto?
             </h2>
 
             <a href="mailto:khrawklabs@outlook.com" className="contato-email">
@@ -343,6 +332,6 @@ export default function App() {
       </main>
 
       <Rodape />
-    </>
+    </div>
   );
 }

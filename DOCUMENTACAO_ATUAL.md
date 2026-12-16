@@ -1,8 +1,13 @@
-# Documentacao Atual - Landing Page Khrawk Labs
+# Khrawk Labs | Vitrine e BateCerto
 
+A home e a rota /projetos/batecerto usam branco, grafite e amarelo #FFDA31. O tema fica restrito a .labs. As páginas anteriores mantêm seus temas. A harpia escura fica em public/harpia.svg. A marca e as telas do BateCerto ficam em public/projetos/batecerto.
+
+O BateCerto aparece na vitrine e no rodapé como produto em desenvolvimento. A página apresenta o fluxo da equipe e do gestor e abre uma conversa no WhatsApp da Khrawk Labs para interessados. Não há contratação, cadastro ou promessa de disponibilidade. Ao lançar, confirmar domínio, links e recursos antes de alterar o status.
+
+Verificação em webapp com npm ci, npm run lint e npm run build. Em npm run preview, testar 320, 390, 900 e 1366 px. Conferir menu, acesso pela vitrine e rodapé, retorno a /#produtos e acesso direto à rota. Confirmar que o botão de interesse aponta ao WhatsApp correto sem enviar mensagem.
 ## 1) Visao geral
 
-Este repositorio contem a landing institucional da Khrawk Labs e as paginas dedicadas dos produtos `Velo` e `AuDuo`.
+Este repositorio contem a landing institucional da Khrawk Labs e as paginas dedicadas de Velo, AuDuo, SOS Maringá e BateCerto.
 
 Objetivos:
 - apresentar marca e proposta de valor;
