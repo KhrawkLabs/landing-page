@@ -94,6 +94,7 @@ export default function App() {
 
               <img
                 src="/harpia.svg"
+                width="1072" height="1054"
                 alt=""
                 aria-hidden="true"
                 className="home-marca"
