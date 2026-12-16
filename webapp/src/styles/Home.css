@@ -314,7 +314,7 @@ body:has(.labs)::after { display: none; }
 .labs .home-hero-grade { grid-template-columns: 1.7fr 1fr; gap: 3vw; }
 .labs .home-titulo { font-size:clamp(40px,6.1vw,88px); letter-spacing:-.065em; line-height:1.04; }
 .labs .destaque { color:inherit; background:linear-gradient(transparent 73%,var(--ambar) 73% 93%,transparent 93%); }
-.labs .home-marca { background:var(--ambar); border-radius:50%; max-width:360px; padding:12%; filter:none; opacity:1; }
+.labs .home-marca { max-width: 340px; height: auto; object-fit: contain; opacity: 1; }
 .labs .home-sub { margin-top:24px; }
 .labs .botao, .labs .card-acao, .labs .servico-acao { text-transform:none; font:600 1rem/1.4 var(--display); letter-spacing:0; }
 .labs .servico-num, .labs .servico-acao, .labs .card-acao, .labs .piloto .rotulo { color:var(--osso); }

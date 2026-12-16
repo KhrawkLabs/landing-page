@@ -1,6 +1,6 @@
 # Khrawk Labs | Vitrine e BateCerto
 
-A home e a rota /projetos/batecerto usam branco, grafite e amarelo #FFDA31. O tema fica restrito a .labs. As páginas anteriores mantêm seus temas. A harpia escura fica em public/harpia.svg. A marca e as telas do BateCerto ficam em public/projetos/batecerto.
+A home e a rota /projetos/batecerto usam branco, grafite e amarelo #FFDA31. O tema fica restrito a .labs. As páginas anteriores mantêm seus temas. A harpia em public/harpia.svg usa as curvas da arte original da marca, sem círculo ou máscara, com margem interna para preservar as extremidades. A marca e as telas do BateCerto ficam em public/projetos/batecerto.
 
 O BateCerto aparece na vitrine e no rodapé como produto em desenvolvimento. A página apresenta o fluxo da equipe e do gestor e abre uma conversa no WhatsApp da Khrawk Labs para interessados. Não há contratação, cadastro ou promessa de disponibilidade. Ao lançar, confirmar domínio, links e recursos antes de alterar o status.
 
